@@ -9,6 +9,6 @@ test ('deve subtrair dois numeros', () => {
 });
 
 test ('deve somar os numeros negativos' , () => {
-    expect(somar(-3, -4)).toBe(-5); // Mensagem inclusa para simular conflito
+    expect(somar(-1, -4)).toBe(-5); // Resolver conflito de merge da branch develop
 });
 
