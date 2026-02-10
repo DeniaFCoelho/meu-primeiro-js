@@ -7,3 +7,8 @@ test ('deve somar dois numeros', () => {
 test ('deve subtrair dois numeros', () => {
     expect(subtrair(5, 3)).toBe(2);
 });
+
+test ('deve somar os numeros negativos' , () => {
+    expect(somar(-1, -4)).toBe(-5); // Resolver conflito de merge da branch develop
+});
+
